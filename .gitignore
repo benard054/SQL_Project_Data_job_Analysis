@@ -1,0 +1,8 @@
+# ignore CSV data folder
+csv_files/
+
+# ignore VS Code settings folder
+.vscode/
+
+# ignore system files
+.DS_Store
